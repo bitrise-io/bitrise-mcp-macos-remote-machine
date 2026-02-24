@@ -1,3 +1,5 @@
+> **DEPRECATED**: This MCP server is no longer usable. The features have been migrated into a Bitrise product. If you are interested in the private beta, please [contact Bitrise](https://bitrise.io/contact).
+
 # Bitrise Remote Machine MCP Server
 
 MCP Server for Bitrise Remote Machines, enabling AI assistants to create and manage remote macOS virtual machines for executing commands, running builds, and transferring files.
